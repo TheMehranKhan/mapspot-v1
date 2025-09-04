@@ -12,7 +12,7 @@
 
 MapSpot is an open-source web application that allows users to share their locations on an interactive map. Perfect for community building, event coordination, or simply showcasing beautiful places around the world.
 
-![MapSpot Demo](https://via.placeholder.com/800x400/4285f4/ffffff?text=MapSpot+Demo+Screenshot)
+https://themehrankhan.hashnode.dev/building-mapspot-a-modern-location-sharing-platform-with-react-nodejs-and-interactive-maps?showSharer=true
 
 ## ✨ Features
 
