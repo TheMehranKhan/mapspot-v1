@@ -1,0 +1,36 @@
+{
+  "name": "mapspot",
+  "version": "1.0.0",
+  "description": "A beautiful, lightweight location sharing platform built with React, Node.js, and interactive Leaflet maps",
+  "main": "index.js",
+  "scripts": {
+    "dev": "./dev.sh",
+    "build": "cd frontend && npm run build",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "location-sharing",
+    "maps",
+    "leaflet",
+    "react",
+    "nodejs",
+    "sqlite",
+    "typescript",
+    "docker",
+    "open-source"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mapspot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mapspot/issues"
+  },
+  "homepage": "https://github.com/yourusername/mapspot#readme"
+}
