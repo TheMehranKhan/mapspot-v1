@@ -243,7 +243,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 **Email**: your.email@example.com
 - 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/mapspot/issues)
 - 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/mapspot/discussions)
 
@@ -251,5 +250,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <p align="center">
   <strong>⭐ Star this repository if you find it helpful!</strong><br>
-  Made with ❤️ by <a href="https://github.com/yourusername">Your Name</a>
+  Made with ❤️ by <a href="https://github.com/themehrankhan">Mehran</a>
 </p>
